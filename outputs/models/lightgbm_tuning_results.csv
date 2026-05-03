@@ -1,0 +1,7 @@
+name,map_at_3,best_iteration,n_estimators,learning_rate,num_leaves,min_child_samples,subsample,colsample_bytree,reg_alpha,reg_lambda
+more_leaves,0.32495444444451643,916,1500,0.03,63,20,0.9,0.9,0.1,0.1
+more_regularized,0.3244933333334043,1121,1500,0.03,31,50,0.9,0.9,0.5,1.0
+slower_learning,0.32444333333340364,1947,2200,0.02,31,20,0.9,0.9,0.1,0.1
+lower_sampling,0.3244255555556287,1347,1500,0.03,31,20,0.8,0.8,0.1,0.1
+baseline,0.3235888888889594,1170,1500,0.03,31,20,0.9,0.9,0.1,0.1
+fewer_leaves,0.32300000000007195,1498,1500,0.03,15,20,0.9,0.9,0.1,0.1

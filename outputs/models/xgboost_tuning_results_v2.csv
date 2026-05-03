@@ -1,0 +1,7 @@
+name,map_at_3,n_estimators,learning_rate,max_depth,min_child_weight,subsample,colsample_bytree,reg_alpha,reg_lambda
+depth7_regularized,0.330308888888968,800,0.035,7,2,0.85,0.85,0.3,2.0
+depth6_slow,0.32858333333340806,1100,0.03,6,1,0.9,0.9,0.1,1.0
+depth6_more_trees,0.3280422222222999,900,0.035,6,1,0.9,0.9,0.1,1.0
+depth7,0.32782000000007655,700,0.035,7,1,0.9,0.9,0.1,1.0
+depth6_current,0.32716555555563076,700,0.04,6,1,0.9,0.9,0.1,1.0
+depth6_less_reg,0.326502222222295,800,0.035,6,1,0.95,0.95,0.0,0.5
